@@ -10,6 +10,3 @@
 [ [amWiki 官网文档中心](https://amwiki.org/doc/) ]
 
 
-![](/FYSETC/4.3-3D-printer-touch-panel/wiki/images/20180202-e1b2810c.png)  
-![](/FYSETC/4.3-3D-printer-touch-panel/wiki/images/20180202-bab0937c.png)  
-![](/FYSETC/4.3-3D-printer-touch-panel/wiki/images/20180202-d1c67f43.png)  
